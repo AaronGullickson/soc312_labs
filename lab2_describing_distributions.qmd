@@ -1,0 +1,74 @@
+---
+title: "Describing Distributions"
+author: "Your name here"
+format: pdf
+editor: visual
+---
+
+```{r}
+#| label: setup
+#| include: false 
+
+# This is an R code chunk that sets up some default parameters, loads the data,
+# and loads the ggplot library. DO NOT EDIT OR REMOVE THIS CODE CHUNK. Whenever
+# you start working on your project, you should use the green play button on the
+# right, to load all the data and settings here.
+library(ggplot2)
+load("example_data/crimes.RData")
+load("example_data/earnings.RData")
+load("example_data/movies.RData")
+load("example_data/politics.RData")
+load("example_data/popularity.RData")
+load("example_data/sex.RData")
+load("example_data/titanic.RData")
+```
+
+## Instructions
+
+Please do not modify anything above this section, except for your name in the author field at the top.
+
+Follow the instructions on Canvas to create a PDF from this quarto file that shows and describes the distribution of several variables. Each variable should be placed in a separate section with appropriate headers. You can use the template below to get started, but ultimately you should replace everything with the correct variables and you should also remove these instructions.
+
+Be sure to label each of your figures with a unique label that starts with "fig-". Then you can reference it in the text like @fig-label.
+
+## Variable 1 Name
+
+Be sure to describe your variable in addition to producing the figure. This description should include some summary measures in the case of quantitative variables.
+
+```{r}
+#| label: fig-label
+#| fig-cap: Put a caption here
+
+# code for the figure goes here. Replace the label and fig-cap above with 
+# something appropriate.
+```
+
+A description goes here.
+
+## Variable 2 Name
+
+Be sure to describe your variable in addition to producing the figure. This description should include some summary measures in the case of quantitative variables.
+
+```{r}
+#| label: fig-another-label
+#| fig-cap: Put a caption here
+
+# code for the figure goes here. Replace the label and fig-cap above with 
+# something appropriate.
+```
+
+A description goes here.
+
+## Variable 3 Name
+
+Be sure to describe your variable in addition to producing the figure. This description should include some summary measures in the case of quantitative variables.
+
+```{r}
+#| label: fig-yet-another-label
+#| fig-cap: Put a caption here
+
+# code for the figure goes here. Replace the label and fig-cap above with 
+# something appropriate.
+```
+
+A description goes here.

@@ -1,0 +1,70 @@
+---
+title: "Building Models"
+author: "Your name here"
+format: pdf
+editor: visual
+---
+
+```{r}
+#| label: setup
+#| include: false
+
+# This is an R code chunk that sets up some default parameters, loads the data,
+# and loads the ggplot library. DO NOT EDIT THIS CODE CHUNK. Whenever you start
+# working on your project, you should use the green play button on the right,
+# to load all the data and settings here.
+library(ggplot2)
+library(modelsummary)
+load("example_data/crimes.RData")
+load("example_data/earnings.RData")
+load("example_data/movies.RData")
+load("example_data/politics.RData")
+load("example_data/popularity.RData")
+load("example_data/sex.RData")
+load("example_data/titanic.RData")
+```
+
+## Instructions
+
+Please do not modify anything above this section, except for your name in the author field at the top.
+
+Follow the instructions on Canvas to create a PDF from this quarto file that describes several multivariate models. You can use the template below to get started, but ultimately you should replace everything with the correct variables and you should also remove these instructions.
+
+## This is a section header
+
+This is some random text that you should replace with a description of the results from your table. Take the time to describe your results thoroughly.
+
+```{r}
+#| label: tbl-models
+#| tbl-cap: Put a caption here
+
+# This is an R code chunk. The R code here is producing an easily readable table
+# of regression model results. You can get a preview of this table by hitting
+# the green play button on the right. You can use this R code chunk as a
+# template for your own, but you should replace the code with proper code for
+# the assignment.
+
+# replace these models with the models you need
+model1 <- lm(box_office~I(runtime-90), data=movies)
+model2 <- lm(box_office~I(runtime-90)+maturity_rating, data=movies)
+model3 <- lm(box_office~I(runtime-90)+maturity_rating+I(metascore-50), data=movies)
+model4 <- lm(box_office~I(runtime-90)*maturity_rating+I(metascore-50), data=movies)
+
+modelsummary(list(model1, model2, model3, model4), 
+             output = "gt",
+             stars = c("*" = 0.05,"**" = 0.01, "***" = 0.001),
+             # Comment out coef_map until you have your models finalized. All 
+             # names on the left must match exact names from coef command. 
+             # Confirm that all variables are showing in  the final table.
+             #coef_map = c("(Intercept)" = "Intercept",
+             #             "I(runtime - 90)" = "Runtime (in minutes)",
+             #            "maturity_ratingPG" = "PG",
+             #            "maturity_ratingPG-13" = "PG-13",
+             #            "maturity_ratingR" = "R",
+             #            "I(metascore-50)" = "Metascore rating",
+             #            "I(runtime - 90):maturity_ratingPG" = "Runtime x PG",
+             #            "I(runtime - 90):maturity_ratingPG-13" = "Runtime X PG-13",
+             #            "I(runtime - 90):maturity_ratingR" = "Runtime X R"),
+             gof_map = c("nobs", "r.squared"),
+             notes = "Standard errors shown in parenthesis")
+```

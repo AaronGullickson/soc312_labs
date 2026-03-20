@@ -1,0 +1,80 @@
+---
+title: "Making Inferences"
+author: "Your name here"
+format: pdf
+editor: visual
+---
+
+```{r setup, include=FALSE}
+#| label: setup
+#| include: false
+
+# This is an R code chunk that sets up some default parameters, loads the data,
+# and loads the ggplot library. DO NOT EDIT THIS CODE CHUNK. Whenever you start
+# working on your project, you should use the green play button on the right,
+# to load all the data and settings here.
+load("example_data/crimes.RData")
+load("example_data/earnings.RData")
+load("example_data/movies.RData")
+load("example_data/politics.RData")
+load("example_data/popularity.RData")
+load("example_data/sex.RData")
+load("example_data/titanic.RData")
+```
+
+## Instructions
+
+Please do not modify anything above this section, except for your name in the author field at the top.
+
+Follow the instructions on Canvas to create a PDF from this quarto file that does several different hypothesis tests. You can use the R code chunks to show your work. Each test should be placed in a separate section with appropriate headers. You can use the template below to get started, but ultimately you should replace everything with the correct values and you should also remove these instructions.
+
+## Hypothesis Test 1
+
+```{r}
+# This is an R code chunk. The R code here will be written to the output when
+# you knit the document. You can use this code chunk to do the calculations for
+# your test
+```
+
+This is some text that you should use to describe your results. Be sure to include:
+
+-   The sample statistic
+-   The standard error for your test
+-   The t-statistic for your test
+-   The p-value for your test (if smaller than 0.0001, report "less than 0.0001")
+-   An interpretation of the p-value in one sentence.
+-   A final decision about your test based on the p-value.
+
+## Hypothesis Test 2
+
+```{r}
+# This is an R code chunk. The R code here will be written to the output when
+# you knit the document. You can use this code chunk to do the calculations for
+# your test
+```
+
+This is some text that you should use to describe your results. Be sure to include:
+
+-   The sample statistic
+-   The standard error for your test
+-   The t-statistic for your test
+-   The p-value for your test (if smaller than 0.0001, report "less than 0.0001")
+-   An interpretation of the p-value in one sentence.
+-   A final decision about your test based on the p-value.
+
+## Hypothesis Test 3
+
+```{r}
+# This is an R code chunk. The R code here will be written to the output when
+# you knit the document. You can use this code chunk to do the calculations for
+# your test
+```
+
+This is some text that you should use to describe your results. Be sure to include:
+
+-   The sample statistic
+-   The standard error for your test
+-   The t-statistic for your test
+-   The p-value for your test (if smaller than 0.0001, report "less than 0.0001")
+-   An interpretation of the p-value in one sentence.
+-   A final decision about your test based on the p-value.

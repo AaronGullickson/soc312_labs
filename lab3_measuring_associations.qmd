@@ -1,0 +1,66 @@
+---
+title: "Measuring Associations"
+author: "Your name here"
+format: pdf
+editor: visual
+---
+
+```{r}
+#| label: setup
+#| include: false
+
+# This is an R code chunk that sets up some default parameters, loads the data,
+# and loads the ggplot library. DO NOT EDIT THIS CODE CHUNK. Whenever you start
+# working on your project, you should use the green play button on the right,
+# to load all the data and settings here.
+library(ggplot2)
+load("example_data/crimes.RData")
+load("example_data/earnings.RData")
+load("example_data/movies.RData")
+load("example_data/politics.RData")
+load("example_data/popularity.RData")
+load("example_data/sex.RData")
+load("example_data/titanic.RData")
+```
+
+## Instructions
+
+Please do not modify anything above this section, except for your name in the author field at the top.
+
+Follow the instructions on Canvas to create a PDF from this quarto file that describes several different associations between two variables. Each association should be placed in a separate section with appropriate headers. You can use the template below to get started, but ultimately you should replace everything with the correct variables and you should also remove these instructions.
+
+## Association 1 Name
+
+This is some random text that you should replace with a description of the association between your variables. This should include a description of measurements and a figure.
+
+```{r}
+#| label: fig-label
+#| fig-cap: This is where your caption goes.
+
+# Code goes here. Be sure to replace the label and fig-cap with something
+# more appropriate.
+```
+
+## Association 2 Name
+
+This is some random text that you should replace with a description of the association between your variables. This should include a description of measurements and a figure.
+
+```{r}
+#| label: fig-another-label
+#| fig-cap: This is where your caption goes.
+
+# Code goes here. Be sure to replace the label and fig-cap with something
+# more appropriate.
+```
+
+## Association 3 Name
+
+This is some random text that you should replace with a description of the association between your variables. This should include a description of measurements and a figure.
+
+```{r}
+#| label: fig-yet-another-label
+#| fig-cap: This is where your caption goes.
+
+# Code goes here. Be sure to replace the label and fig-cap with something
+# more appropriate.
+```
